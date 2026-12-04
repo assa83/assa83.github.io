@@ -65,6 +65,12 @@
   icon: coles-scraper.png
   blurb: Coles Australia grocery prices, half-price and multibuy specials, unit prices and barcodes.
   repo: assa83/australian-supermarket-prices-api
+- slug: threads-scraper
+  name: Threads Scraper & Keyword Monitor
+  family: Content & social data
+  icon: threads-scraper.png
+  blurb: Public Threads posts by keyword or account, profiles and replies, with a monitor mode for new mentions.
+  repo: assa83/threads-scraper-api
 - slug: youtube-transcript-scraper
   name: YouTube Transcript Scraper
   family: Content & social data
