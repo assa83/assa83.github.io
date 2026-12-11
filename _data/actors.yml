@@ -71,6 +71,12 @@
   icon: threads-scraper.png
   blurb: Public Threads posts by keyword or account, profiles and replies, with a monitor mode for new mentions.
   repo: assa83/threads-scraper-api
+- slug: tiktok-transcript-scraper
+  name: TikTok Transcript Scraper & Monitor
+  family: Content & social data
+  icon: tiktok-transcript-scraper.png
+  blurb: Spoken text of TikTok videos and of a creator's latest videos, with timestamps, SRT or VTT and a monitor for new videos.
+  repo: assa83/tiktok-transcript-api
 - slug: youtube-transcript-scraper
   name: YouTube Transcript Scraper
   family: Content & social data
