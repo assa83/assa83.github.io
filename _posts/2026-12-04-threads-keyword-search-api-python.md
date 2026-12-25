@@ -107,7 +107,7 @@ The script then lists the five most liked posts; in this run they had between 88
 
 Add `--only-new` and schedule the script (cron, GitHub Actions, or an Apify Schedule on the actor itself). The actor keeps the IDs it delivered in a named store, one per keyword, and you pay only for posts you have not received from that monitor.
 
-In my test, the first `--only-new` run returned **18 posts** and a second one a few seconds later returned **0**. The 18 is worth noticing: it was much less than the 81 of the plain search with the same keyword and dates. Threads does not return the same results on every request, so treat a single run as a sample, not a census, and run the monitor regularly.
+In a test on 25 December 2026 with the same keyword, a plain run returned **75 posts**, the first `--only-new` run right after it **78**, and a second `--only-new` run **5**. Of the 75 plain results, 74 were also in the first monitor run. Those last 5 are mostly posts that Threads had not shown a minute earlier: it does not return the same results on every request, so treat a single run as a sample, not a census, and run the monitor regularly.
 
 ## Without code
 
@@ -115,7 +115,7 @@ These saved tasks open with the input already filled in:
 
 - [Threads keyword search](https://apify.com/lagenuina_agency/threads-scraper/examples/threads-keyword-search)
 - [Brand mention monitor](https://apify.com/lagenuina_agency/threads-scraper/examples/threads-brand-mention-monitor)
-- [Posts of one account](https://apify.com/lagenuina_agency/threads-scraper/examples/zuckerberg-threads-posts)
+- [Posts of one account](https://apify.com/lagenuina_agency/threads-scraper/examples/zuckerberg-threads-posts) (since December 2026 Threads often shows logged-out visitors only the newest 4-5)
 - [Profiles and follower counts](https://apify.com/lagenuina_agency/threads-scraper/examples/threads-profiles-followers)
 
 More Python, JavaScript and an n8n workflow: [assa83/threads-scraper-api](https://github.com/assa83/threads-scraper-api).

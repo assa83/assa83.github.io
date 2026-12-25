@@ -65,6 +65,12 @@
   icon: coles-scraper.png
   blurb: Coles Australia grocery prices, half-price and multibuy specials, unit prices and barcodes.
   repo: assa83/australian-supermarket-prices-api
+- slug: facebook-page-scraper
+  name: Facebook Page Scraper
+  family: Content & social data
+  icon: facebook-page-scraper.png
+  blurb: Followers, contacts and latest posts of public Facebook pages, with likes, comments, shares and engagement rate.
+  repo: assa83/facebook-page-api
 - slug: threads-scraper
   name: Threads Scraper & Keyword Monitor
   family: Content & social data
